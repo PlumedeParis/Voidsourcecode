@@ -1,6 +1,6 @@
 package com.voidclient.module.world;
 
-import com.voidclient.build.Schematic;
+import com.voidclient.schematic.Schematic;
 import com.voidclient.gui.Theme;
 import com.voidclient.module.Category;
 import com.voidclient.module.Module;
